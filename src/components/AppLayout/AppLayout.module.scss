@@ -28,3 +28,20 @@
     padding: 1.5rem 1rem;
   }
 }
+
+.footer {
+  border-top: 1px solid $border-subtle;
+  color: $text-muted;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.8125rem;
+}
+
+.footerLink {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+
+  &:hover {
+    color: $text-secondary;
+  }
+}

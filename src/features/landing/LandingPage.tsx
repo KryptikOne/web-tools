@@ -25,7 +25,6 @@ export default function LandingPage() {
 			<footer className={styles.footer}>
 				<div className="mx-auto flex max-w-[1180px] flex-wrap justify-between gap-3">
 					<span>bittbott.dev</span>
-					<span>Free tools that run in your browser.</span>
 				</div>
 			</footer>
 		</div>
